@@ -31,9 +31,6 @@ export const metadata: Metadata = {
   creator: 'AEV Studios',
   publisher: 'AEV Studios',
   metadataBase: new URL('https://aevstudios.in'),
-  alternates: {
-    canonical: 'https://aevstudios.in',
-  },
   robots: {
     index: true,
     follow: true,

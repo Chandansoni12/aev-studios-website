@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: 'AEV Studios — AI Automation & Growth Systems',
   description:
     'AEV Studios designs, builds and integrates intelligent business systems that help companies automate operations and scale.',
+  alternates: {
+    canonical: '/',
+  },
 };
 
 export default function HomePage() {
