@@ -97,6 +97,15 @@ section[data-framer-name="Section - Brands and Statistics"],
   padding-top: 40px !important;
 }
 
+#projects .framer-1pteqwh {
+  grid-template-rows: auto !important;
+  grid-auto-rows: auto !important;
+}
+
+#projects.framer-bm2xd9 {
+  padding-bottom: 48px !important;
+}
+
 /* Center giant AEV STUDIOS brand text in footer & make bottom credits non-clickable */
 .framer-hge15g,
 .framer-67y250,
