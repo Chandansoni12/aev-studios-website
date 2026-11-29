@@ -75,7 +75,15 @@ section[data-framer-name="Section - Brands and Statistics"],
 .framer-mgetgi-container,
 .framer-4b3siv-container,
 .ssr-variant:has(.framer-mgetgi-container),
-.ssr-variant:has(.framer-4b3siv-container) {
+.ssr-variant:has(.framer-4b3siv-container),
+#projects,
+section[data-framer-name="Section - Projects"],
+.framer-bm2xd9,
+.framer-xicb4q-container,
+.framer-1hlmho5-container,
+.ssr-variant:has(.framer-xicb4q-container),
+.ssr-variant:has(.framer-1hlmho5-container),
+a[href*="#projects"] {
   display: none !important;
   visibility: hidden !important;
   opacity: 0 !important;
@@ -192,8 +200,10 @@ a[href*="x.com"] {
     object-fit: contain !important;
   }
 
-  /* Hero: fit AEV STUDIOS cleanly without right-edge clipping */
+  /* Hero: fit AEV STUDIOS + floating badges cleanly in same style as desktop */
   #hero {
+    position: relative !important;
+    padding-top: 96px !important;
     padding-left: 16px !important;
     padding-right: 16px !important;
   }
@@ -208,28 +218,71 @@ a[href*="x.com"] {
     width: 100% !important;
   }
 
-  #hero .framer-8ck2yw > .ssr-variant.hidden-zgsw7e,
-  [data-framer-appear-id="drn9mx"],
-  [data-framer-appear-id="tqofvi"],
-  [data-framer-appear-id="1h224it"] {
+  #hero .framer-8ck2yw > .ssr-variant.hidden-zgsw7e {
     display: none !important;
   }
 
-  #main #hero svg.framer-d1vi1q {
-    width: 100% !important;
-    max-width: 100% !important;
+  #hero .ssr-variant:has(.framer-tqofvi-container),
+  #hero .ssr-variant:has(.framer-drn9mx-container),
+  #hero .ssr-variant:has(.framer-1h224it-container) {
+    display: block !important;
+    visibility: visible !important;
+  }
+
+  #hero .framer-tqofvi-container {
+    display: block !important;
+    position: absolute !important;
+    top: 122px !important;
+    left: 10% !important;
+    width: auto !important;
     height: auto !important;
-    overflow: hidden !important;
+    z-index: 3 !important;
+    transform: translate(-50%, -50%) scale(0.55) rotate(-14deg) !important;
+    pointer-events: none !important;
+  }
+
+  #hero .framer-drn9mx-container {
+    display: block !important;
+    position: absolute !important;
+    top: 122px !important;
+    left: 56% !important;
+    width: auto !important;
+    height: auto !important;
+    z-index: 3 !important;
+    transform: translate(-50%, -50%) scale(0.52) rotate(-8deg) !important;
+    pointer-events: none !important;
+  }
+
+  #hero .framer-1h224it-container {
+    display: block !important;
+    position: absolute !important;
+    top: 128px !important;
+    left: 88% !important;
+    width: auto !important;
+    height: auto !important;
+    z-index: 3 !important;
+    transform: translate(-50%, -50%) scale(0.52) rotate(-10deg) !important;
+    pointer-events: none !important;
+  }
+
+  #main #hero svg.framer-d1vi1q {
+    width: 82% !important;
+    max-width: 340px !important;
+    height: auto !important;
+    overflow: visible !important;
     display: block !important;
     margin: 0 auto !important;
   }
 
   #main #hero svg.framer-d1vi1q h1 {
-    font-size: 92px !important;
-    --framer-font-size: 92px !important;
-    letter-spacing: -0.04em !important;
-    --framer-letter-spacing: -0.04em !important;
-    line-height: 0.95 !important;
+    font-family: "Oswald", "Oswald Placeholder", sans-serif !important;
+    --framer-font-family: "Oswald", "Oswald Placeholder", sans-serif !important;
+    font-size: 159.7px !important;
+    --framer-font-size: 159.7px !important;
+    letter-spacing: -12px !important;
+    --framer-letter-spacing: -12px !important;
+    line-height: 100% !important;
+    --framer-line-height: 100% !important;
     text-align: center !important;
     --framer-text-alignment: center !important;
   }
