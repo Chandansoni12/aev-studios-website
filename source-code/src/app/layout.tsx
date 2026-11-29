@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   authors: [{ name: 'Chandan Soni', url: 'https://www.linkedin.com/in/chandan-soni-4917012b6/' }],
   creator: 'AEV Studios',
   publisher: 'AEV Studios',
-  metadataBase: new URL('https://aevstudios.com'),
+  metadataBase: new URL('https://aevstudios.in'),
   alternates: {
-    canonical: 'https://aevstudios.com',
+    canonical: 'https://aevstudios.in',
   },
   robots: {
     index: true,
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     siteName: 'AEV Studios',
-    url: 'https://aevstudios.com',
+    url: 'https://aevstudios.in',
     images: [{ url: '/images/aev-logo-dark.png', alt: 'AEV Studios Logo' }],
   },
   twitter: {

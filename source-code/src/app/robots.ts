@@ -12,6 +12,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
       },
     ],
-    sitemap: 'https://aevstudios.com/sitemap.xml',
+    sitemap: 'https://aevstudios.in/sitemap.xml',
   };
 }

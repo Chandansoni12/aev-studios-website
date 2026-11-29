@@ -376,7 +376,7 @@ export const AEV_CONTENT = {
       { name: 'LinkedIn', href: '#' },
       { name: 'Instagram', href: '#' },
       { name: 'YouTube', href: '#' },
-      { name: 'Email', href: 'mailto:hello@aevstudios.com' },
+      { name: 'Email', href: 'mailto:hello@aevstudios.in' },
     ],
     copyright: '© 2026 AEV STUDIOS. ALL RIGHTS RESERVED.',
   },

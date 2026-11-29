@@ -8,7 +8,7 @@
 - **Location**: Jagdalpur, Chhattisgarh, India
 - **Phone**: +91 82530-14500
 - **Email**: aevstudio.mail9@gmail.com
-- **Website**: https://aevstudios.com
+- **Website**: https://aevstudios.in
 
 ## Core Services
 1. **Custom Web Experiences**: High-converting Next.js & React websites, Framer-grade motion systems, and technical SEO architecture.
