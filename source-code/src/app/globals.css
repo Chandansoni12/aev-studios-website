@@ -75,15 +75,7 @@ section[data-framer-name="Section - Brands and Statistics"],
 .framer-mgetgi-container,
 .framer-4b3siv-container,
 .ssr-variant:has(.framer-mgetgi-container),
-.ssr-variant:has(.framer-4b3siv-container),
-#projects,
-section[data-framer-name="Section - Projects"],
-.framer-bm2xd9,
-.framer-xicb4q-container,
-.framer-1hlmho5-container,
-.ssr-variant:has(.framer-xicb4q-container),
-.ssr-variant:has(.framer-1hlmho5-container),
-a[href*="#projects"] {
+.ssr-variant:has(.framer-4b3siv-container) {
   display: none !important;
   visibility: hidden !important;
   opacity: 0 !important;
